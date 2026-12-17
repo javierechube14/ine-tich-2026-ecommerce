@@ -1,5 +1,8 @@
 # Desigualdad Digital, Prácticas de Privacidad y Comercio Electrónico en España (TIC-H 2026)
 
+> **English abstract.** Using INE TIC-H household microdata, this applied social-data analysis studies digital inequality in Spain: online purchasing, privacy-management practices and generative-AI adoption by educational level and socioeconomic position. Full report in Spanish: https://javierechube14.github.io/ine-tich-2026-ecommerce/
+
+
 Análisis sociológico aplicado sobre estratificación socioeconómica, prácticas efectivas de gestión de privacidad y adopción de IA generativa en el comercio electrónico español, elaborado a partir de los microdatos oficiales de la **Encuesta sobre Equipamiento y Uso de TIC en los Hogares (TIC-H 2026)** del Instituto Nacional de Estadística (INE).
 
 🔗 **[Ver informe interactivo completo (HTML)](https://javierechube14.github.io/ine-tich-2026-ecommerce/)**
